@@ -9,20 +9,23 @@ Stack: **Python Flask only** (Flask + Werkzeug, stdlib `sqlite3` — no SQLAlche
 no Node build step). Custom CSS in `static/css/`, vanilla JS in `static/js/`
 (nav, scroll reveal, stats count-up, tools marquee — no build step, no 3D).
 
-Design: dark orange theme (redesigned 2026-12-03 from Shariful's portrait
-photo — warm near-black `#0E0B09` background sampled from the coat, vivid
-orange `#F96A06` accent sampled from the photo background, amber `#FFB347`),
-Plus Jakarta Sans + JetBrains Mono, responsive mobile-first (375 / 768 / 1024
-/ 1440px), from the ui-ux-pro-max design skill. The hero is a split layout —
-copy left, his orange portrait photo right (`static/images/shariful-orange.jpg`,
-900×1057, converted from the portrait he sent) with an orange glow — plus an
-animated gradient headline, social pills incl. WhatsApp, a browser-frame
-terminal with live typing animation, drifting orange/amber orbs, floating proof
-cards and tool chips. The story section still shows his outdoor portrait
-(`shariful.jpg`, photo left, text right). The old animated bot GIF
-(`hero-bot.gif`, built with PIL in ~/workspace/hero-bot-gif/) is kept in the
-repo but no longer shown. (Marketplace rating badges were removed 2026-11-23
-— ratings change, so static numbers go stale.)
+Design: orange theme (redesigned 2026-12-03 from Shariful's portrait
+photo — the page background IS the photo's vivid orange `#F96A06`, in place
+of the old white; near-black `#14100C` surfaces echo the coat — black cards,
+black header pill, black buttons with warm-white text on orange; bright orange
+`#FF8A3D` accents on the black surfaces, amber `#FFB347`), Plus Jakarta Sans
++ JetBrains Mono, responsive mobile-first (375 / 768 / 1024 / 1440px), from the
+ui-ux-pro-max design skill. His portrait (`static/images/shariful-orange.jpg`,
+900×1057, converted from the portrait he sent) is the photo everywhere on the
+site now — hero (with a black frame and glow), story section (square crop),
+About page, header avatar and og:image; the old photos (`shariful.jpg`,
+`shariful-outdoor.jpg`) are no longer referenced. The hero is a split layout —
+copy left (black headline, white gradient second line), portrait right — plus
+social pills incl. WhatsApp, a browser-frame terminal with live typing
+animation, drifting orbs, floating proof cards and tool chips. The old animated
+bot GIF (`hero-bot.gif`, built with PIL in ~/workspace/hero-bot-gif/) is kept
+in the repo but no longer shown. (Marketplace rating badges were removed
+2026-11-23 — ratings change, so static numbers go stale.)
 
 ## Features
 
