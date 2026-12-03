@@ -25,9 +25,17 @@ copy left (black headline, white gradient second line), portrait right — plus
 social pills incl. WhatsApp, a browser-frame terminal with live typing
 animation, drifting orbs, floating proof cards and tool chips. In-page scrolling
 is smooth (`scroll-behavior: smooth`, disabled for reduced-motion users);
-photos lift/scale subtly on hover. Favicon: orange rounded square with a black
-"PS" monogram (`static/images/favicon.svg` + `favicon.ico` 16/32/48 +
-`apple-touch-icon.png` 180, linked in `base.html`, theme-color `#F96A06`).
+photos lift/scale subtly on hover. Favicon: Shariful's photo (face close-up crop of the portrait, orange
+background) — `favicon.ico` 16/32/48 + `favicon-192.png` + `apple-touch-icon.png`
+180, linked in `base.html`, theme-color `#F96A06`. (The earlier orange "PS"
+monogram favicon.svg was replaced 2026-12-03 and removed from the repo.) UI
+audit 2026-12-03 (all 7 pages, desktop + mobile): no horizontal overflow
+anywhere, all images have alt text, FAQ single-open works, keyboard focus
+visible, marquee loops; fixed in the same commit — invisible muted text on
+black surfaces (`.cta-box .muted`, `.form .muted` now #C9BFB4), muted text on
+orange darkened to #3D2410 (4.86:1), card + footer links raised to 44px tap
+targets on mobile. Hero gradient headline is 2.96:1 (large display text, reads
+fine) — left as is.
 SEO: per-page meta descriptions, canonical URLs, Open Graph + Twitter cards,
 JSON-LD Person &amp; WebSite schema, `/robots.txt` (admin disallowed) and a
 dynamic `/sitemap.xml` (5 pages + all published projects). The old animated
