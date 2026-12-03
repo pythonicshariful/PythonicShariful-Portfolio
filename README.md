@@ -9,11 +9,20 @@ Stack: **Python Flask only** (Flask + Werkzeug, stdlib `sqlite3` — no SQLAlche
 no Node build step). Custom CSS in `static/css/`, vanilla JS in `static/js/`
 (nav, scroll reveal, stats count-up, tools marquee — no build step, no 3D).
 
-Design: light premium agency theme (pale mint `#EEFDF9` background, deep navy
-`#213D63` headings, violet `#5B3FF8` + teal `#0AA692` accents), Plus Jakarta
-Sans + JetBrains Mono, responsive mobile-first (375 / 768 / 1024 / 1440px),
-from the ui-ux-pro-max design skill. The homepage story section shows his
-portrait (photo left, text right); the hero itself stays text-free of photos — split layout with an animated bot GIF (hero-bot.gif, built with PIL in ~/workspace/hero-bot-gif/), animated gradient headline, social pills incl. WhatsApp, a browser-frame terminal with live typing animation, drifting gradient orbs, floating proof cards and tool chips. (Marketplace rating badges were removed 2026-11-23 — ratings change, so static numbers go stale.)
+Design: dark orange theme (redesigned 2026-12-03 from Shariful's portrait
+photo — warm near-black `#0E0B09` background sampled from the coat, vivid
+orange `#F96A06` accent sampled from the photo background, amber `#FFB347`),
+Plus Jakarta Sans + JetBrains Mono, responsive mobile-first (375 / 768 / 1024
+/ 1440px), from the ui-ux-pro-max design skill. The hero is a split layout —
+copy left, his orange portrait photo right (`static/images/shariful-orange.jpg`,
+900×1057, converted from the portrait he sent) with an orange glow — plus an
+animated gradient headline, social pills incl. WhatsApp, a browser-frame
+terminal with live typing animation, drifting orange/amber orbs, floating proof
+cards and tool chips. The story section still shows his outdoor portrait
+(`shariful.jpg`, photo left, text right). The old animated bot GIF
+(`hero-bot.gif`, built with PIL in ~/workspace/hero-bot-gif/) is kept in the
+repo but no longer shown. (Marketplace rating badges were removed 2026-11-23
+— ratings change, so static numbers go stale.)
 
 ## Features
 
