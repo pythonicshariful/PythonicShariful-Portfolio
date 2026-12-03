@@ -7,11 +7,11 @@ import os
 import re
 import secrets
 import sqlite3
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from functools import wraps
 
 from flask import (
-    Flask, abort, flash, g, jsonify, redirect, render_template,
+    Flask, Response, abort, flash, g, jsonify, redirect, render_template,
     request, session, url_for,
 )
 from werkzeug.security import check_password_hash, generate_password_hash
@@ -553,6 +553,38 @@ def health():
     return jsonify({"status": "ok" if db_ok else "error",
                     "database": "ok" if db_ok else "error"}), \
         200 if db_ok else 500
+
+
+@app.route("/robots.txt")
+def robots_txt():
+    lines = [
+        "User-agent: *",
+        "Allow: /",
+        "Disallow: /admin",
+        "Disallow: /admin/",
+        "Sitemap: https://pythonicshariful.tech/sitemap.xml",
+    ]
+    return Response("\n".join(lines) + "\n", mimetype="text/plain")
+
+
+@app.route("/sitemap.xml")
+def sitemap_xml():
+    base = request.url_root.rstrip("/")
+    today = date.today().isoformat()
+    urls = [("/", "1.0"), ("/about", "0.8"), ("/services", "0.9"),
+            ("/projects", "0.9"), ("/contact", "0.7")]
+    slugs = get_db().execute(
+        "SELECT slug FROM projects WHERE is_published = 1 "
+        "ORDER BY sort_order").fetchall()
+    urls += [(f"/projects/{row['slug']}", "0.8") for row in slugs]
+    items = "".join(
+        f"<url><loc>{base}{path}</loc><lastmod>{today}</lastmod>"
+        f"<priority>{priority}</priority></url>"
+        for path, priority in urls)
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+           f"{items}</urlset>")
+    return Response(xml, mimetype="application/xml")
 
 
 # ---------------------------------------------------------------- admin: auth

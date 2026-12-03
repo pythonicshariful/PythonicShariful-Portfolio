@@ -17,15 +17,23 @@ black header pill, black buttons with warm-white text on orange; bright orange
 + JetBrains Mono, responsive mobile-first (375 / 768 / 1024 / 1440px), from the
 ui-ux-pro-max design skill. His portrait (`static/images/shariful-orange.jpg`,
 900×1057, converted from the portrait he sent) is the photo everywhere on the
-site now — hero (with a black frame and glow), story section (square crop),
-About page, header avatar and og:image; the old photos (`shariful.jpg`,
-`shariful-outdoor.jpg`) are no longer referenced. The hero is a split layout —
+site now — hero (with a black frame and glow, lifting slightly on hover),
+story section (square crop), About page, header avatar and og:image; the old
+photos (`shariful.jpg`, `shariful-outdoor.jpg`) were removed from the repo on
+2026-12-03. The hero is a split layout —
 copy left (black headline, white gradient second line), portrait right — plus
 social pills incl. WhatsApp, a browser-frame terminal with live typing
-animation, drifting orbs, floating proof cards and tool chips. The old animated
-bot GIF (`hero-bot.gif`, built with PIL in ~/workspace/hero-bot-gif/) is kept
-in the repo but no longer shown. (Marketplace rating badges were removed
-2026-11-23 — ratings change, so static numbers go stale.)
+animation, drifting orbs, floating proof cards and tool chips. In-page scrolling
+is smooth (`scroll-behavior: smooth`, disabled for reduced-motion users);
+photos lift/scale subtly on hover. Favicon: orange rounded square with a black
+"PS" monogram (`static/images/favicon.svg` + `favicon.ico` 16/32/48 +
+`apple-touch-icon.png` 180, linked in `base.html`, theme-color `#F96A06`).
+SEO: per-page meta descriptions, canonical URLs, Open Graph + Twitter cards,
+JSON-LD Person &amp; WebSite schema, `/robots.txt` (admin disallowed) and a
+dynamic `/sitemap.xml` (5 pages + all published projects). The old animated
+bot GIF (`hero-bot.gif`) was removed from the repo on 2026-12-03; its builder
+still lives in ~/workspace/hero-bot-gif/ if ever needed. (Marketplace rating
+badges were removed 2026-11-23 — ratings change, so static numbers go stale.)
 
 ## Features
 

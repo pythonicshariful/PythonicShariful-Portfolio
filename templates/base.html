@@ -4,10 +4,37 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{% block title %}Pythonic Shariful — Web Scraping &amp; Automation Expert{% endblock %}</title>
-<meta name="description" content="Shariful Islam (Pythonic Shariful) — Python developer building web scrapers, automation & checkout bots, monitoring bots and Flask web apps. Verified live before delivery.">
-<meta property="og:title" content="Pythonic Shariful — Web Scraping &amp; Automation Expert">
+<meta name="description" content="{% block meta_description %}Shariful Islam (Pythonic Shariful) — Python developer building web scrapers, automation &amp; checkout bots, monitoring bots and Flask web apps. Verified live before delivery.{% endblock %}">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#F96A06">
+<link rel="canonical" href="{{ request.base_url }}">
+<link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='images/favicon.svg') }}">
+<link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/favicon.ico') }}">
+<link rel="apple-touch-icon" href="{{ url_for('static', filename='images/apple-touch-icon.png') }}">
+<meta property="og:site_name" content="Pythonic Shariful">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="{{ self.title() | striptags }}">
+<meta property="og:description" content="{{ self.meta_description() | striptags }}">
 <meta property="og:type" content="website">
+<meta property="og:url" content="{{ request.base_url }}">
 <meta property="og:image" content="{{ url_for('static', filename='images/shariful-orange.jpg', _external=True) }}">
+<meta property="og:image:alt" content="Shariful Islam — studio portrait on a vivid orange background, black coat and sunglasses">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ self.title() | striptags }}">
+<meta name="twitter:description" content="{{ self.meta_description() | striptags }}">
+<meta name="twitter:image" content="{{ url_for('static', filename='images/shariful-orange.jpg', _external=True) }}">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+  {"@type": "Person", "name": "Shariful Islam", "alternateName": "Pythonic Shariful",
+   "jobTitle": "Python Developer — Web Scraping & Automation",
+   "url": "https://pythonicshariful.tech/",
+   "image": "https://pythonicshariful.tech/static/images/shariful-orange.jpg",
+   "sameAs": ["https://github.com/pythonicshariful", "https://www.linkedin.com/in/pythonicshariful141/", "https://www.facebook.com/tanvirmahamud.shariful.3", "https://www.fiverr.com/python_shariful", "https://www.freelancer.com/u/pythonicshariful"],
+   "knowsAbout": ["Web Scraping", "Selenium", "Playwright", "Scrapy", "Python", "Flask", "Automation Bots", "Data Pipelines"]},
+  {"@type": "WebSite", "name": "Pythonic Shariful", "url": "https://pythonicshariful.tech/",
+   "description": "Shariful Islam — Python developer building web scrapers, automation & checkout bots, monitoring bots and Flask web apps."}
+]}
+</script>
 <script>document.documentElement.classList.replace('no-js', 'js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

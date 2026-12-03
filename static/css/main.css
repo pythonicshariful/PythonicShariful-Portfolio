@@ -584,3 +584,12 @@ p.pv-chat { font-family: var(--font-sans); font-size: .85rem; }
 .social-row a { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; padding: .45rem 1.05rem; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--on-dark); font-size: .92rem; font-weight: 600; }
 .social-row a:hover { border-color: var(--accent); color: var(--accent); }
 .social-row svg { width: 16px; height: 16px; color: var(--accent-text); flex-shrink: 0; }
+
+/* Subtle motion — smooth in-page scroll + hover lifts (2026-12-03) */
+html { scroll-behavior: smooth; }
+.hero-photo { transition: transform 400ms ease; }
+.hero-photo.reveal.visible:hover { transform: translateY(-6px); }
+.hero-photo img { transition: box-shadow 400ms ease; }
+.hero-photo:hover img { box-shadow: 0 32px 70px rgba(20, 16, 12, .5), var(--shadow-lg); }
+.story-photo img, .about-photo img { transition: transform 400ms ease, box-shadow 400ms ease; }
+.story-photo img:hover, .about-photo img:hover { transform: scale(1.02); }
